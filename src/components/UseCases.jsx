@@ -1,6 +1,7 @@
 import React from 'react';
 import './UseCases.css';
 import { Building, Stethoscope, Heart } from 'lucide-react';
+import useCasesClinicianImg from '../assets/use-cases-clinician.png';
 
 const UseCases = () => {
     const cases = [
@@ -44,7 +45,7 @@ const UseCases = () => {
                         </p>
                     </div>
                     <div className="header-image-wrapper">
-                        <img src="/src/assets/use-cases-clinician.png" alt="Clinician with Tablet" className="header-image" />
+                        <img src={useCasesClinicianImg} alt="Clinician with Tablet" className="header-image" />
                     </div>
                 </div>
                 <div className="cases-grid">

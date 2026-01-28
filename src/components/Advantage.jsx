@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './Advantage.css';
 import { User, Building2, Map } from 'lucide-react';
+import advantageCareImg from '../assets/advantage-care.png';
 
 const Advantage = () => {
     const [activeTab, setActiveTab] = useState('patients');
@@ -58,7 +59,7 @@ const Advantage = () => {
                     <div className="advantage-content">
                         <div className="advantage-card">
                             <div className="card-image-container">
-                                <img src="/src/assets/advantage-care.png" alt="Patient Comfort" />
+                                <img src={advantageCareImg} alt="Patient Comfort" />
                             </div>
                             <div className="card-text-content">
                                 <h3>{content[activeTab].title}</h3>

@@ -1,6 +1,7 @@
 import React from 'react';
 import './WhyCanada.css';
 import { AlertCircle, Clock, Users, MapPin } from 'lucide-react';
+import whyCanadaImg from '../assets/why-canada.png';
 
 const WhyCanada = () => {
     const issues = [
@@ -45,7 +46,7 @@ const WhyCanada = () => {
 
                     <div className="why-solution">
                         <div className="image-wrapper">
-                            <img src="/src/assets/why-canada.png" alt="Hospital at Home" className="why-image" />
+                            <img src={whyCanadaImg} alt="Hospital at Home" className="why-image" />
                         </div>
                         <div className="solution-card">
                             <h3>The ResiliCare Solution</h3>
