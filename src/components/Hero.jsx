@@ -1,0 +1,76 @@
+import React from 'react';
+import { ArrowRight, PlayCircle } from 'lucide-react';
+import './Hero.css';
+
+const Hero = () => {
+    return (
+        <section className="hero">
+            <div className="container hero-container">
+                <div className="hero-content">
+                    <div className="hero-badge">
+                        <span className="badge-dot"></span>
+                        Now available in Ontario & BC
+                    </div>
+                    <h1 className="hero-title">
+                        Transform Canadian Healthcare with <span className="text-gradient">Hospital-at-Home</span> Care
+                    </h1>
+                    <p className="hero-subtitle">
+                        Remote monitoring and AI-powered care that keeps seniors and rural patients out of crowded ERs — addressing hallway medicine and chronic wait-time crises.
+                    </p>
+                    <div className="hero-actions">
+                        <button className="btn btn-primary btn-lg">
+                            Request a Demo
+                            <ArrowRight size={18} className="btn-icon" />
+                        </button>
+                        <button className="btn btn-outline btn-lg">
+                            <PlayCircle size={18} className="btn-icon" />
+                            Learn How it Works
+                        </button>
+                    </div>
+
+                    <div className="hero-stats">
+                        <div className="stat-item">
+                            <span className="stat-value">40%</span>
+                            <span className="stat-label">Reduction in ER Visits</span>
+                        </div>
+                        <div className="stat-divider"></div>
+                        <div className="stat-item">
+                            <span className="stat-value">24/7</span>
+                            <span className="stat-label">AI Remote Monitoring</span>
+                        </div>
+                        <div className="stat-divider"></div>
+                        <div className="stat-item">
+                            <span className="stat-value">15min</span>
+                            <span className="stat-label">Average Setup Time</span>
+                        </div>
+                    </div>
+                </div>
+
+                {/* Visual Decoration */}
+                <div className="hero-visual">
+                    {/* Video Background */}
+
+
+                    <div className="glow-sphere sphere-1"></div>
+                    <div className="glow-sphere sphere-2"></div>
+                </div>
+            </div>
+            <div className="video-background">
+                <video
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    className="hero-video"
+                    poster="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                >
+                    <source src="https://assets.mixkit.co/videos/preview/mixkit-senior-couple-walking-in-the-park-4248-large.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                </video>
+                <div className="video-overlay"></div>
+            </div>
+        </section>
+    );
+};
+
+export default Hero;

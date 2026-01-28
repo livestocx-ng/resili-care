@@ -1,0 +1,57 @@
+.policy-impact {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+    color: white;
+    padding: 4rem 0;
+}
+
+.policy-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.policy-content {
+    flex: 1;
+}
+
+.policy-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.policy-text {
+    font-size: 1.125rem;
+    opacity: 0.9;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.policy-decoration {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.policy-badge {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-pill);
+    font-weight: 500;
+    backdrop-filter: blur(4px);
+}
+
+@media (max-width: 768px) {
+    .policy-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .policy-decoration {
+        justify-content: center;
+    }
+}

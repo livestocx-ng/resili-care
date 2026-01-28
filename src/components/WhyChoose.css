@@ -1,0 +1,45 @@
+.why-choose {
+    background-color: var(--bg-primary);
+}
+
+.choose-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.choose-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.benefit-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    background-color: white;
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    transition: all 0.2s;
+}
+
+.benefit-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-sm);
+}
+
+.benefit-icon {
+    color: var(--primary-color);
+    flex-shrink: 0;
+}
+
+.benefit-card span {
+    font-weight: 500;
+    color: var(--text-main);
+}

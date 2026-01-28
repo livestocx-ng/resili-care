@@ -1,0 +1,114 @@
+.how-it-works {
+    background-color: var(--bg-primary);
+    text-align: center;
+}
+
+.section-header {
+    margin-bottom: 5rem;
+}
+
+.section-subtitle {
+    color: var(--text-muted);
+    font-size: 1.125rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.steps-container {
+    position: relative;
+}
+
+.steps-line {
+    position: absolute;
+    top: 100px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--border-subtle) 20%, var(--border-subtle) 80%, transparent);
+    z-index: 1;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+.step-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+.step-number {
+    font-size: 5rem;
+    font-weight: 700;
+    color: var(--bg-secondary);
+    line-height: 1;
+    position: absolute;
+    top: -40px;
+    z-index: -1;
+    opacity: 0.5;
+}
+
+.step-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border: 1px solid var(--border-subtle);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+}
+
+.step-card h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: var(--text-main);
+}
+
+.step-card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .steps-line {
+        display: none;
+    }
+
+    .step-number {
+        position: relative;
+        top: 0;
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        color: var(--primary-color);
+        opacity: 1;
+        background: rgba(37, 99, 235, 0.1);
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+    }
+
+    .step-icon-wrapper {
+        display: none;
+    }
+}
