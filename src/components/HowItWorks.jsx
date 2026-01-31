@@ -19,13 +19,13 @@ const HowItWorks = () => {
         {
             id: 3,
             title: "AI-Driven Alerts",
-            desc: "Predictive analytics detect risk early — notifying care teams before conditions worsen.",
+            desc: "Predictive analytics detect risk early, notifying care teams before conditions worsen.",
             icon: <Bell size={32} />
         },
         {
             id: 4,
             title: "Clinician Dashboard",
-            desc: "Care teams get actionable trends, risk scores, and alerts — seamlessly integrated for clinical decision support.",
+            desc: "Care teams get actionable trends, risk scores and alerts, seamlessly integrated for clinical decision support.",
             icon: <LayoutDashboard size={32} />
         }
     ];

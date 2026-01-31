@@ -9,7 +9,7 @@ const Evidence = () => {
                 <div className="evidence-header">
                     <h2 className="section-title">Results & Evidence</h2>
                     <p className="evidence-intro">
-                        ResiliCare AI builds on the Virtual Ward / Hospital-at-Home model: a way to deliver care traditionally administered in hospitals — like monitoring, assessment, and nurse/clinician follow-ups — directly in the home environment.
+                        ResiliCare AI builds on the Virtual Ward / Hospital-at-Home model: a way to deliver care traditionally administered in hospitals like monitoring, assessment and nurse/clinician follow-ups directly in the home environment.
                     </p>
                 </div>
 
@@ -17,7 +17,7 @@ const Evidence = () => {
                     <div className="testimonial-card">
                         <Quote className="quote-icon" size={32} />
                         <p className="quote-text">
-                            “ResiliCare AI helped us reduce ER visits by tracking vitals and trends early — our clinicians can intervene before escalation.”
+                            “ResiliCare AI helped us reduce ER visits by tracking vitals and trends early, our clinicians can intervene before escalation.”
                         </p>
                         <div className="quote-author">
                             <strong>Healthcare Administrator</strong>

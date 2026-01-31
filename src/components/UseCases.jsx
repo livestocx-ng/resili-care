@@ -28,7 +28,7 @@ const UseCases = () => {
             title: "Patients & Families",
             items: [
                 "Easy setup and engagement tools",
-                "Real-time guided care",
+                "Real time guided care",
                 "Peace of mind and connection back to the care team"
             ]
         }

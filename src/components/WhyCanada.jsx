@@ -11,7 +11,7 @@ const WhyCanada = () => {
         },
         {
             icon: <AlertCircle size={20} />,
-            text: "“Hallway medicine” — patients treated in corridors"
+            text: "“Hallway medicine” patients treated in corridors"
         },
         {
             icon: <Users size={20} />,
@@ -51,7 +51,7 @@ const WhyCanada = () => {
                         <div className="solution-card">
                             <h3>The ResiliCare Solution</h3>
                             <p>
-                                We bring hospital-grade care into the comfort of home, so patients get timely care and hospitals regain capacity.
+                                We bring hospital grade care into the comfort of home, so patients get timely care and hospitals regain capacity.
                             </p>
                             <div className="solution-stats">
                                 <div className="stat-circle">

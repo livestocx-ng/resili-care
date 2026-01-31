@@ -15,7 +15,7 @@ const Hero = () => {
                         Transform Canadian Healthcare with <span className="text-gradient">Hospital-at-Home</span> Care
                     </h1>
                     <p className="hero-subtitle">
-                        Remote monitoring and AI-powered care that keeps seniors and rural patients out of crowded ERs — addressing hallway medicine and chronic wait-time crises.
+                        Remote monitoring and AI-powered care that keeps seniors and rural patients out of crowded ERs, addressing hallway medicine and chronic wait-time crises.
                     </p>
                     <div className="hero-actions">
                         <button className="btn btn-primary btn-lg">

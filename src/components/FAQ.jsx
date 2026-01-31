@@ -16,7 +16,7 @@ const FAQ = () => {
         },
         {
             q: "Is internet required?",
-            a: "Models require basic connectivity for real-time updates, but our devices feature offline buffering to store data until a connection is re-established."
+            a: "Models require basic connectivity for real-time updates, but our devices feature offline buffering to store data until a connection is reestablished."
         }
     ];
 

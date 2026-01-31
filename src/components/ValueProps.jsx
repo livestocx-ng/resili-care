@@ -11,7 +11,7 @@ const ValueProps = () => {
         },
         {
             icon: <Home size={24} />,
-            title: "Home-Based Care",
+            title: "Home Based Care",
             desc: "Improve patient comfort and outcomes in their own environment."
         },
         {
