@@ -5,7 +5,8 @@
   --bg-secondary: #F8F9FA;
   --text-main: #111827;
   --text-muted: #6B7280;
-  --primary-color: #2563EB; /* Royal Blue */
+  --primary-color: #2563EB;
+  /* Royal Blue */
   --primary-hover: #1D4ED8;
   --accent-glow: rgba(37, 99, 235, 0.15);
   --border-subtle: #E5E7EB;
@@ -44,6 +45,12 @@ button {
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 2rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
 }
 
 /* Utility Utilities */

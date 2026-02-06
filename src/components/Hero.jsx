@@ -3,6 +3,13 @@ import { ArrowRight, PlayCircle } from 'lucide-react';
 import './Hero.css';
 
 const Hero = () => {
+    const scrollToContact = () => {
+        const contactSection = document.getElementById('contact');
+        if (contactSection) {
+            contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    };
+
     return (
         <section className="hero">
             <div className="container hero-container">
@@ -18,7 +25,7 @@ const Hero = () => {
                         Remote monitoring and AI-powered care that keeps seniors and rural patients out of crowded ERs, addressing hallway medicine and chronic wait-time crises.
                     </p>
                     <div className="hero-actions">
-                        <button className="btn btn-primary btn-lg">
+                        <button onClick={scrollToContact} className="btn btn-primary btn-lg">
                             Request a Demo
                             <ArrowRight size={18} className="btn-icon" />
                         </button>

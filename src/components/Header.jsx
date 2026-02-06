@@ -18,6 +18,13 @@ const Header = () => {
     setMobileMenuOpen(!mobileMenuOpen);
   };
 
+  const scrollToContact = () => {
+    const contactSection = document.getElementById('contact');
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <header className={`header ${scrolled ? 'scrolled' : ''}`}>
       <div className="container header-container">
@@ -36,12 +43,12 @@ const Header = () => {
           <a href="#how-it-works" onClick={() => setMobileMenuOpen(false)}>How it Works</a>
           <a href="#advantage" onClick={() => setMobileMenuOpen(false)}>Advantage</a>
           <a href="#results" onClick={() => setMobileMenuOpen(false)}>Results</a>
-          <button className="btn btn-primary btn-sm mobile-only-btn">
+          <button onClick={() => { scrollToContact(); setMobileMenuOpen(false); }} className="btn btn-primary btn-sm mobile-only-btn">
             Request a Demo
           </button>
         </nav>
 
-        <button className="btn btn-primary btn-sm desktop-only-btn">
+        <button onClick={scrollToContact} className="btn btn-primary btn-sm desktop-only-btn">
           Request a Demo
         </button>
       </div>
