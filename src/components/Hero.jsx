@@ -16,10 +16,10 @@ const Hero = () => {
                 <div className="hero-content">
                     <div className="hero-badge">
                         <span className="badge-dot"></span>
-                        Now available in Ontario & BC
+                        Now available
                     </div>
                     <h1 className="hero-title">
-                        Transform Canadian Healthcare with <span className="text-gradient">Hospital-at-Home</span> Care
+                        Transform Healthcare with <span className="text-gradient">Hospital-at-Home</span> Care
                     </h1>
                     <p className="hero-subtitle">
                         Remote monitoring and AI-powered care that keeps seniors and rural patients out of crowded ERs, addressing hallway medicine and chronic wait-time crises.
@@ -49,6 +49,11 @@ const Hero = () => {
                         <div className="stat-item">
                             <span className="stat-value">15min</span>
                             <span className="stat-label">Average Setup Time</span>
+                        </div>
+                        <div className="stat-divider"></div>
+                        <div className="stat-item">
+                            <span className="stat-value">30%</span>
+                            <span className="stat-label">Cost Reduction</span>
                         </div>
                     </div>
                 </div>

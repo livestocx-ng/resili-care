@@ -2,7 +2,7 @@ import React from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import ValueProps from './components/ValueProps';
-import WhyCanada from './components/WhyCanada';
+import WhyHealthcare from './components/WhyHealthcare';
 import HowItWorks from './components/HowItWorks';
 import Advantage from './components/Advantage';
 import PolicyImpact from './components/PolicyImpact';
@@ -20,7 +20,7 @@ function App() {
       <main>
         <Hero />
         <ValueProps />
-        <WhyCanada />
+        <WhyHealthcare />
         <HowItWorks />
         <Advantage />
         <PolicyImpact />

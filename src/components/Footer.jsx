@@ -8,7 +8,7 @@ const Footer = () => {
                 <div className="footer-content">
                     <div className="footer-brand">
                         <h3>ResiliCare AI</h3>
-                        <p>Hospital-at-Home Care for Canada</p>
+                        <p>Hospital-at-Home Care</p>
                     </div>
                     <div className="footer-links">
                         <a href="#">Privacy Policy</a>

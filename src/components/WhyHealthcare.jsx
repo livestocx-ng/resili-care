@@ -1,9 +1,9 @@
 import React from 'react';
-import './WhyCanada.css';
+import './WhyHealthcare.css';
 import { AlertCircle, Clock, Users, MapPin } from 'lucide-react';
 import whyCanadaImg from '../assets/why-canada.png';
 
-const WhyCanada = () => {
+const WhyHealthcare = () => {
     const issues = [
         {
             icon: <Clock size={20} />,
@@ -11,7 +11,7 @@ const WhyCanada = () => {
         },
         {
             icon: <AlertCircle size={20} />,
-            text: "“Hallway medicine” patients treated in corridors"
+            text: "Overcrowding where patients are treated in corridors"
         },
         {
             icon: <Users size={20} />,
@@ -19,19 +19,19 @@ const WhyCanada = () => {
         },
         {
             icon: <MapPin size={20} />,
-            text: "Limited access to care in rural regions"
+            text: "Limited access to care in remote and underserved regions"
         }
     ];
 
     return (
-        <section className="why-canada section">
+        <section className="why-healthcare section">
             <div className="container">
                 <div className="why-grid">
                     <div className="why-content">
                         <span className="section-label">The Healthcare Crisis</span>
-                        <h2 className="section-title">Why Canada Needs ResiliCare AI</h2>
+                        <h2 className="section-title">Why Healthcare Needs ResiliCare AI</h2>
                         <p className="section-intro">
-                            Canada’s healthcare system is struggling. Preventable hospitalizations, delayed care, and huge economic burdens are the result.
+                            Modern healthcare systems are struggling. Preventable hospitalizations, delayed care, and huge economic burdens are the result.
                         </p>
 
                         <div className="issue-list">
@@ -71,4 +71,4 @@ const WhyCanada = () => {
     );
 };
 
-export default WhyCanada;
+export default WhyHealthcare;
