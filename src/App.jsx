@@ -12,6 +12,7 @@ import Evidence from './components/Evidence';
 import FAQ from './components/FAQ';
 import FinalCTA from './components/FinalCTA';
 import Footer from './components/Footer';
+import CrisisStats from './components/CrisisStats';
 
 function App() {
   return (
@@ -19,15 +20,14 @@ function App() {
       <Header />
       <main>
         <Hero />
-        <ValueProps />
-        <WhyHealthcare />
-        <HowItWorks />
-        <Advantage />
-        <PolicyImpact />
-        <WhyChoose />
-        <UseCases />
-        <Evidence />
-        <FAQ />
+        <CrisisStats />
+        <Advantage /> {/* The Solution */}
+        <Evidence /> {/* Expected Impact */}
+        <PolicyImpact /> {/* Market Opportunity */}
+        <HowItWorks /> {/* Global Scalability */}
+        <ValueProps /> {/* Competitive Differentiation */}
+        <WhyChoose /> {/* Why Now */}
+        <UseCases /> {/* Target Audience */}
         <FinalCTA />
       </main>
       <Footer />

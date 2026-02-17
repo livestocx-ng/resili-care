@@ -17,8 +17,8 @@ const FinalCTA = () => {
                     <h2>Ready to transform care?</h2>
                     <p>Request a demo, Partner with us, or Contact our team today.</p>
                     <div className="cta-buttons">
-                        <button onClick={scrollToContact} className="btn btn-primary btn-lg">Request a Demo</button>
-                        {/* <button className="btn btn-outline btn-lg cta-outline">Contact Sales</button> */}
+                        <button onClick={scrollToContact} className="btn btn-primary btn-lg">Request NHS Pilot</button>
+                        <button className="btn btn-outline btn-lg cta-outline">Partner for Deployment</button>
                     </div>
 
 
@@ -29,7 +29,7 @@ const FinalCTA = () => {
                             <button>Subscribe</button>
                         </div>
                     </div>
-                    
+
                     <div style={{ marginTop: '4rem' }}>
                         <ContactUs />
                     </div>

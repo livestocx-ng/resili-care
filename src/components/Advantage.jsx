@@ -1,80 +1,60 @@
-import React, { useState } from 'react';
 import './Advantage.css';
-import { User, Building2, Map } from 'lucide-react';
-import advantageCareImg from '../assets/advantage-care.png';
+import { Activity, MessageSquare, Users, Video, BarChart2 } from 'lucide-react';
 
 const Advantage = () => {
-    const [activeTab, setActiveTab] = useState('patients');
-
-    const content = {
-        patients: {
-            title: "For Patients",
-            icon: <User size={20} />,
-            points: [
-                "Stay safe and comfortable at home",
-                "Lower risk of hospital-acquired infections",
-                "Personalized care plans and alerts"
-            ]
+    const features = [
+        {
+            icon: <Activity size={24} />,
+            title: "Personalized Diagnostics",
+            desc: "Real-time monitoring of stress, sleep, and emotional patterns. AI identifies burnout indicators enabling preventive intervention."
         },
-        systems: {
-            title: "For Healthcare Systems",
-            icon: <Building2 size={20} />,
-            points: [
-                "Shorter ER wait times",
-                "Fewer unnecessary admissions",
-                "Better clinician workload management"
-            ]
+        {
+            icon: <Users size={24} />,
+            title: "Peer Support Networks",
+            desc: "Anonymous professional communities that reduce isolation and promote psychological safety within high-pressure environments."
         },
-        communities: {
-            title: "For Rural Communities",
-            icon: <Map size={20} />,
-            points: [
-                "Specialist access without travel",
-                "Earlier interventions before emergencies happen",
-                "Equal access to top-tier care"
-            ]
+        {
+            icon: <MessageSquare size={24} />,
+            title: "One-Minute AI Coaching",
+            desc: "Gemini-powered cognitive behavioral micro-interventions delivered in 60-second sessions, ensuring accessibility."
+        },
+        {
+            icon: <BarChart2 size={24} />,
+            title: "Manager Dashboards",
+            desc: "Aggregated, anonymized team-level insights allowing early detection of systemic stressors and organizational strategies."
+        },
+        {
+            icon: <Video size={24} />,
+            title: "Integrated Telehealth",
+            desc: "Escalation pathways to licensed mental health professionals when higher-level support is required."
         }
-    };
+    ];
 
     return (
         <section id="advantage" className="advantage section">
             <div className="container">
-                <div className="advantage-layout">
-                    <div className="advantage-sidebar">
-                        <h2 className="section-title">The ResiliCare AI Advantage</h2>
-                        <div className="tabs">
-                            {Object.keys(content).map((key) => (
-                                <button
-                                    key={key}
-                                    className={`tab-btn ${activeTab === key ? 'active' : ''}`}
-                                    onClick={() => setActiveTab(key)}
-                                >
-                                    {content[key].icon}
-                                    {content[key].title}
-                                </button>
-                            ))}
-                        </div>
-                    </div>
-
-                    <div className="advantage-content">
-                        <div className="advantage-card">
-                            <div className="card-image-container">
-                                <img src={advantageCareImg} alt="Patient Comfort" />
+                <div className="section-header" style={{ textAlign: 'center' }}>
+                    <h2 className="section-title">Preventive Mental Health at Scale</h2>
+                    <p className="section-subtitle">
+                        ResilicareAI is a clinically-aligned, AI-powered platform designed to detect, prevent, and mitigate burnout before escalation.
+                    </p>
+                </div>
+                {/* Reusing existing grid styles or inline for now to ensure grid layout */}
+                <div className="features-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem', marginTop: '3rem' }}>
+                    {features.map((feature, index) => (
+                        <div key={index} className="advantage-card" style={{ padding: '2rem', backgroundColor: 'white', borderRadius: '1rem', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)' }}>
+                            <div className="feature-icon" style={{ color: '#2563eb', marginBottom: '1rem' }}>
+                                {feature.icon}
                             </div>
-                            <div className="card-text-content">
-                                <h3>{content[activeTab].title}</h3>
-                                <ul className="benefit-list">
-                                    {content[activeTab].points.map((point, idx) => (
-                                        <li key={idx}>
-                                            <span className="check-icon">✓</span>
-                                            {point}
-                                        </li>
-                                    ))}
-                                </ul>
-                            </div>
-                            <div className="card-decoration"></div>
+                            <h3 style={{ fontSize: '1.25rem', fontWeight: 'bold', marginBottom: '0.5rem' }}>{feature.title}</h3>
+                            <p style={{ color: '#4b5563' }}>{feature.desc}</p>
                         </div>
-                    </div>
+                    ))}
+                </div>
+                <div style={{ marginTop: '3rem', textAlign: 'center', maxWidth: '800px', marginInline: 'auto' }}>
+                    <p style={{ fontSize: '1.125rem', color: '#111827', fontWeight: '500' }}>
+                        ResilicareAI integrates preventive, early-detection, and escalation care within a unified digital resilience continuum.
+                    </p>
                 </div>
             </div>
         </section>

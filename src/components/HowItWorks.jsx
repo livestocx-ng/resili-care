@@ -1,32 +1,32 @@
 import React from 'react';
 import './HowItWorks.css';
-import { ClipboardCheck, Activity, Bell, LayoutDashboard } from 'lucide-react';
+import { Flag, Globe, MapPin, Users } from 'lucide-react';
 
 const HowItWorks = () => {
     const steps = [
         {
             id: 1,
-            title: "Patient Onboarding",
-            desc: "Patients (especially seniors and rural residents) receive intuitive, age-friendly monitoring tools and app setup.",
-            icon: <ClipboardCheck size={32} />
+            title: "UK NHS Pilots",
+            desc: "Initial deployment and regulatory compliance within the UK healthcare system.",
+            icon: <Flag size={32} />
         },
         {
             id: 2,
-            title: "Remote Monitoring",
-            desc: "Wearables and home devices send vitals and symptom reports directly into ResiliCare’s secure AI platform.",
-            icon: <Activity size={32} />
+            title: "EU Expansion",
+            desc: "Scaling to Germany and the Nordics, adhering to EU data standards.",
+            icon: <MapPin size={32} />
         },
         {
             id: 3,
-            title: "AI-Driven Alerts",
-            desc: "Predictive analytics detect risk early, notifying care teams before conditions worsen.",
-            icon: <Bell size={32} />
+            title: "North America",
+            desc: "Expansion into US & Canada markets, targeting large healthcare providers.",
+            icon: <Users size={32} />
         },
         {
             id: 4,
-            title: "Clinician Dashboard",
-            desc: "Care teams get actionable trends, risk scores and alerts, seamlessly integrated for clinical decision support.",
-            icon: <LayoutDashboard size={32} />
+            title: "APAC Region",
+            desc: "Australia, Singapore, and Japan. AI supporting 70+ languages for global reach.",
+            icon: <Globe size={32} />
         }
     ];
 
@@ -34,8 +34,10 @@ const HowItWorks = () => {
         <section id="how-it-works" className="how-it-works section">
             <div className="container">
                 <div className="section-header">
-                    <h2 className="section-title">How ResiliCare AI Works</h2>
-                    <p className="section-subtitle">A seamless flow from patient home to clinical team.</p>
+                    <h2 className="section-title">Designed for International Health Systems</h2>
+                    <p className="section-subtitle">
+                        Global Digital Mental Health Market: $74B (2026) → $129B (2034).
+                    </p>
                 </div>
 
                 <div className="steps-container">

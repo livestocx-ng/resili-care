@@ -1,35 +1,25 @@
 import React from 'react';
 import './UseCases.css';
-import { Building, Stethoscope, Heart } from 'lucide-react';
-import useCasesClinicianImg from '../assets/use-cases-clinician.png';
+import { Building2, HeartPulse } from 'lucide-react';
 
 const UseCases = () => {
     const cases = [
         {
-            icon: <Building size={32} />,
-            title: "Hospitals & Health Authorities",
+            icon: <HeartPulse size={32} />,
+            title: "NHS & Healthcare Systems",
             items: [
-                "Integrates with existing EMRs",
-                "Supports regulatory compliance",
-                "Enables population health monitoring"
+                "Supporting 1.3M NHS employees",
+                "Reducing the £30K+ cost per nurse replacement",
+                "Preventive retention offering strong ROI"
             ]
         },
         {
-            icon: <Stethoscope size={32} />,
-            title: "Primary Care & Specialists",
+            icon: <Building2 size={32} />,
+            title: "High-Stress Corporates",
             items: [
-                "Daily vitals and symptom surveillance",
-                "AI risk scoring",
-                "Alerts based on trends, not just thresholds"
-            ]
-        },
-        {
-            icon: <Heart size={32} />,
-            title: "Patients & Families",
-            items: [
-                "Easy setup and engagement tools",
-                "Real time guided care",
-                "Peace of mind and connection back to the care team"
+                "Financial services, legal, and consulting",
+                "Aligning ESG with employee well-being",
+                "Driving productivity and retention"
             ]
         }
     ];
@@ -39,16 +29,13 @@ const UseCases = () => {
             <div className="container">
                 <div className="use-cases-header">
                     <div className="header-content">
-                        <h2 className="section-title">Use Cases</h2>
+                        <h2 className="section-title">Target Priority Segment</h2>
                         <p className="section-subtitle">
-                            Empowering every stakeholder in the healthcare ecosystem with real-time data and actionable insights.
+                            Tailored solutions for healthcare providers and high-performance organizations.
                         </p>
                     </div>
-                    <div className="header-image-wrapper">
-                        <img src={useCasesClinicianImg} alt="Clinician with Tablet" className="header-image" />
-                    </div>
                 </div>
-                <div className="cases-grid">
+                <div className="cases-grid" style={{ gridTemplateColumns: 'repeat(2, 1fr)' }}>
                     {cases.map((item, index) => (
                         <div key={index} className="case-card">
                             <div className="case-icon">{item.icon}</div>

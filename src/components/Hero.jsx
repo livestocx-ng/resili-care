@@ -16,31 +16,27 @@ const Hero = () => {
                 <div className="hero-content">
                     <div className="hero-badge">
                         <span className="badge-dot"></span>
-                        Now available
+                        Resilicare AI
                     </div>
                     <h1 className="hero-title">
-                        Transform Healthcare with <span className="text-gradient">Hospital-at-Home</span> Care
+                        Digital Resilience Infrastructure <br />
+                        <span className="text-gradient">Addressing the UK’s Workforce Burnout Crisis</span>
                     </h1>
                     <p className="hero-subtitle">
-                        Remote monitoring and AI-powered care that keeps seniors and rural patients out of crowded ERs, addressing hallway medicine and chronic wait-time crises.
+                        A clinically-informed, scalable digital platform delivering preventive mental health support for healthcare systems and high-risk workforces.
                     </p>
                     <div className="hero-actions">
                         <button onClick={scrollToContact} className="btn btn-primary btn-lg">
-                            Request a Demo
+                            Request NHS Pilot
                             <ArrowRight size={18} className="btn-icon" />
                         </button>
                         <button className="btn btn-outline btn-lg">
-                            <PlayCircle size={18} className="btn-icon" />
-                            Learn How it Works
+                            Partner for Deployment
                         </button>
                     </div>
 
                     <div className="hero-stats">
-                        <div className="stat-item">
-                            <span className="stat-value">40%</span>
-                            <span className="stat-label">Reduction in ER Visits</span>
-                        </div>
-                        <div className="stat-divider"></div>
+                        {/* Stats removed as they are moving to a separate section */}
                         <div className="stat-item">
                             <span className="stat-value">24/7</span>
                             <span className="stat-label">AI Remote Monitoring</span>
@@ -54,6 +50,11 @@ const Hero = () => {
                         <div className="stat-item">
                             <span className="stat-value">30%</span>
                             <span className="stat-label">Cost Reduction</span>
+                        </div>
+                        <div className="stat-divider"></div>
+                        <div className="stat-item">
+                            <span className="stat-value">60s</span>
+                            <span className="stat-label">Daily AI Check-in</span>
                         </div>
                     </div>
                 </div>

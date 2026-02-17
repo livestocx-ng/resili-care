@@ -1,28 +1,23 @@
 import React from 'react';
-import { Activity, Home, TrendingUp, Users } from 'lucide-react';
+import { BrainCircuit, ShieldCheck, Stethoscope } from 'lucide-react';
 import './ValueProps.css';
 
 const ValueProps = () => {
     const props = [
         {
-            icon: <Activity size={24} />,
-            title: "Reduce ER Visits",
-            desc: "Prevent unnecessary hospitalizations with early risk detection."
+            icon: <BrainCircuit size={24} />,
+            title: "Preventive AI Detection",
+            desc: "vs. generic meditation apps. We identify early burnout indicators before they escalate."
         },
         {
-            icon: <Home size={24} />,
-            title: "Home Based Care",
-            desc: "Improve patient comfort and outcomes in their own environment."
+            icon: <ShieldCheck size={24} />,
+            title: "Healthcare-Specific Design",
+            desc: "vs. generic HR tools. Built for high-pressure clinical environments and compliance."
         },
         {
-            icon: <Users size={24} />,
-            title: "Senior Monitoring",
-            desc: "Remote oversight for seniors and rural patients using AI insights."
-        },
-        {
-            icon: <TrendingUp size={24} />,
-            title: "Expand Capacity",
-            desc: "Strengthen healthcare system capacity without adding headcount."
+            icon: <Stethoscope size={24} />,
+            title: "Integrated Escalation Pathways",
+            desc: "vs. therapy-only models. A full continuum from support to professional care."
         }
     ];
 
@@ -30,9 +25,9 @@ const ValueProps = () => {
         <section className="value-props">
             <div className="container">
                 <div className="props-header">
-                    <h2>ResiliCare AI helps health systems:</h2>
+                    <h2>Competitive Differentiation</h2>
                 </div>
-                <div className="props-grid">
+                <div className="props-grid" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
                     {props.map((item, index) => (
                         <div key={index} className="prop-card">
                             <div className="prop-icon-wrapper">

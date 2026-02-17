@@ -4,11 +4,11 @@ import { CheckCircle2 } from 'lucide-react';
 
 const WhyChoose = () => {
     const benefits = [
-        "Lower Emergency Department Load",
-        "Reduced Readmissions",
-        "Improved Patient Satisfaction",
-        "Early Detection & Prevention",
-        "Care Continuity Between Visits"
+        "Post-pandemic workforce instability",
+        "NHS staffing shortages",
+        "Regulatory pressure on employer responsibility",
+        "Maturity of AI enabling real-time prevention",
+        "Timely infrastructure response to structural crisis"
     ];
 
     return (
@@ -16,8 +16,8 @@ const WhyChoose = () => {
             <div className="container">
                 <div className="choose-wrapper">
                     <div className="choose-header">
-                        <h2 className="section-title">Why Healthcare Leaders Choose ResiliCare</h2>
-                        <p className="section-subtitle">Delivering measurable value across the care continuum.</p>
+                        <h2 className="section-title">Why Now</h2>
+                        <p className="section-subtitle">Addressing a structural workforce crisis with policy-aligned urgency.</p>
                     </div>
 
                     <div className="benefits-grid">
